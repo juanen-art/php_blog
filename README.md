@@ -52,3 +52,6 @@ python3 app.py
 ```
 ### Servidor Flask en Ubuntu
 ![Servidor Flask en Ubuntu](/Captura%20desde%202025-10-23%2019-21-27.png)
+
+### 4 ENDSPOINT
+![4 ENDSPOINT](/Captura%20desde%202025-10-23%2019-21-27.png)
